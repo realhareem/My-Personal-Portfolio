@@ -1,0 +1,7 @@
+.selection-custom::selection {
+  background-color: #FFD6A6;
+  color: #4A342E;
+}
+html {
+  scroll-behavior: smooth;
+}
